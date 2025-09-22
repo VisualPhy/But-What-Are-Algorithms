@@ -1,0 +1,18 @@
+Look at these numbers and try to find out prime numbers as fast as you can. Well what would be your approach? Probably scanning through the numbers one by one and noting down prime numbers. But how do we identify if a number is prime or not. The basic approach is to divide that number with all numbers less than it except one and the number itself and check the remainder in each case. If it is never zero, we call it a prime number. But for a bigger number, say 1517... it becomes hectic to do this process for us. So using computers to do this task for bigger numbers is a good choice. To do this task, we need to instruct the computers. To instruct, we code. But to code, we need logic, and having a good, elegant logic is important and this is where the algorithms come in.
+
+Algorithm is nothing but flow of logic. Its like start, step one, step two, step 3, end. Thats it. And we put the logic into these steps. Lets understand algorithms by making one. 
+We will design an algorithm to find if a number is prime or not. For this, we let the  user give us the number to be scanned. If its prime, we print "prime" on screen, and if not, we print "not prime".
+
+But before it, let me define some more things. We will use a flowchart to build an algorithm, as it is a nice way to visualise the logic. 
+
+So lets begin. 
+First start.
+Then, we take an input from the user and call it "n". So if the user inputs 5, means n=5. Then we need to divide the number n repeatedly with numbers less than it, so we will initialise a variable called div, meaning divisor. Initialise means we are declaring something and settings its initial value. Here, in this case, we will start with 1 as initial value of div. But we need to start dividing from 2, so... lets just increase value of div by 1. plus equals means we are updating our div by adding some value. So, we have div equals 2 now. Lets start dividing. But we are concerned with rremainder, not division. So we will just calculate remainder, and in many programming laanguages, percentage sign is used to get remainder. 
+Lets apply a condition. n percentage div equals zero or not. If the condition is true, means we got remainder zero, so it must be a prime number. So for in case of true, we print NOT PRIME.
+If the condition is false, means n does not give remainder as zero with div, then we need to check for the next divisor. So we jump back on div plus equals 1, and now, we have our next divisor. This loop goes on, but we need to set limits for the divisor as well, that is it must not exceed than n-1. So after the condition of remainder is false, we assert one more condition, "is div less than n-1". If its true, means we are not yet done with dividing. So, jump back to div+=1. If false, then we are done with dividing by all numbers. And then, we are ready to declare our n as PRIME number.
+
+
+A good practice is always verify the algorithm by taking some examples. Lets take n equals 7. so, div=1. Now div=2. Is remainder of 7/2 zero, no. Is div less than n-1, that is 6? Yes, then jump back to div+=1. 
+
+Well, our algoritm works. 
+But theres a catch. What if user inputs n as 2? Think about what our algorithm will give, and if the reaults are incorrect, ponder upon how to deal with these edge cases and comment down your approaches. Thank you...
